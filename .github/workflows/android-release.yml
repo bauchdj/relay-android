@@ -25,7 +25,13 @@ jobs:
           java-version: "17"
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        # v3 asks sdkmanager for the removed `tools` package and fails; v4 does not.
+        uses: android-actions/setup-android@v4
+
+      - name: Install Android platform 37.0
+        run: |
+          yes | sdkmanager --licenses >/dev/null || true
+          sdkmanager "platforms;android-37.0"
 
       - name: Set up Gradle 9.3.1
         uses: gradle/actions/setup-gradle@v4
