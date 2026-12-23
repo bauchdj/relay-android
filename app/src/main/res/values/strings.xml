@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Relay</string>
+
+    <!-- Navigation -->
+    <string name="nav_share">Share</string>
+    <string name="nav_groups">Groups</string>
+    <string name="nav_history">History</string>
+
+    <!-- Share Composer -->
+    <string name="share_subtitle">Select once, send everywhere</string>
+    <string name="pick_media">Pick Photos &amp; Videos</string>
+    <string name="add_more_media">Add More</string>
+    <string name="clear_media">Clear</string>
+    <string name="empty_tray_title">Drop your media here once</string>
+    <string name="empty_tray_body">Pick photos or videos, or share straight from your Gallery to Relay.</string>
+    <string name="caption_title">Shared Caption</string>
+    <string name="caption_hint">Write a message once for all destinations…</string>
+    <string name="copy_caption">Copy</string>
+    <string name="copied_caption">Caption copied to clipboard</string>
+    <string name="auto_copy_label">Auto-copy when launching each app</string>
+    <string name="saved_groups_header">Quick Groups</string>
+    <string name="destinations_header">Destinations</string>
+    <string name="add_slot_action">Add Chat Slot</string>
+    <string name="no_apps_found">No shareable apps found on this device.</string>
+    <string name="start_queue_cta">Start Queue</string>
+    <string name="staging_media_status">Staging media for reliable re-sending…</string>
+
+    <!-- Queue -->
+    <string name="queue_title">Share Queue</string>
+    <string name="send_next">Send Now</string>
+    <string name="mark_sent_next">Mark Sent &amp; Next</string>
+    <string name="skip_step">Skip</string>
+    <string name="retry_step">Retry</string>
+    <string name="open_share_sheet">System Sheet</string>
+    <string name="queue_complete_title">All caught up!</string>
+    <string name="queue_complete_body">Your batch is saved in History for quick re-sending anytime.</string>
+    <string name="resend_remaining">Re-send Remaining</string>
+    <string name="start_new_batch">New Batch</string>
+    <string name="return_home">Back to Share</string>
+
+    <!-- Groups -->
+    <string name="groups_title">Saved Groups</string>
+    <string name="groups_subtitle">Reusable app &amp; group-chat lists</string>
+    <string name="create_group">New Group</string>
+    <string name="edit_group">Edit Group</string>
+    <string name="delete_group">Delete</string>
+    <string name="load_group">Use Now</string>
+    <string name="empty_groups_title">Save your favorite circles</string>
+    <string name="empty_groups_body">Bundle apps and named chat slots like Family or Work so every photo dump takes two taps.</string>
+
+    <!-- History -->
+    <string name="history_title">Recent Batches</string>
+    <string name="history_subtitle">Staged locally for instant re-sending</string>
+    <string name="clear_all_history">Clear All</string>
+    <string name="resend_batch">Re-send</string>
+    <string name="resume_queue">Resume Queue</string>
+    <string name="empty_history_title">No batches yet</string>
+    <string name="empty_history_body">Every queue you start stays ready here so you never have to reselect photos again.</string>
+
+    <!-- Errors -->
+    <string name="error_no_app_handler">App unavailable — opening system Share Sheet instead.</string>
+    <string name="error_missing_files">Some cached media files were removed from storage.</string>
+</resources>

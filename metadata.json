@@ -1,0 +1,6 @@
+{
+  "name": "Relay",
+  "description": "Select photos and videos once, attach a shared caption, and share step-by-step across multiple apps and group chats without reselecting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
